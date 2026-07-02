@@ -23,5 +23,32 @@ The final output is a stunning, high-resolution Word Cloud image, providing a qu
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Arminsbss/word-cloud-generator.git](https://github.com/YOUR-USERNAME/word-cloud-generator.git)
+   git clone [https://github.com/Arminsbss/word-cloud-generator.git](https://github.com/Arminsbss/word-cloud-generator.git)
    cd word-cloud-generator
+
+```
+
+2. **Install the required dependencies:**
+It is recommended to use a virtual environment.
+```bash
+pip install -r requirements.txt
+
+```
+
+
+3. **Add your text:**
+Place your long text into a file named `sample.txt` in the root directory.
+4. **Run the script:**
+```bash
+python main.py
+
+```
+
+
+5. **View the output:**
+Check the root directory for the beautifully generated `wordcloud_output.png`.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://www.google.com/search?q=https://github.com/Arminsbss/word-cloud-generator/issues).
+

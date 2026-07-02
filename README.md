@@ -23,5 +23,5 @@ The final output is a stunning, high-resolution Word Cloud image, providing a qu
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/word-cloud-generator.git](https://github.com/YOUR-USERNAME/word-cloud-generator.git)
+   git clone [https://github.com/Arminsbss/word-cloud-generator.git](https://github.com/YOUR-USERNAME/word-cloud-generator.git)
    cd word-cloud-generator
